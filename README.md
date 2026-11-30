@@ -2,11 +2,12 @@
 
 # Olá, eu sou a Júlia Kimberly 👋
 
-**Desenvolvedora Júnior · Suporte a Sistemas e AVA**
-Estudante de Análise e Desenvolvimento de Sistemas · Trabalho remoto
+**Desenvolvedora Júnior · Suporte a Sistemas e AVA**<br>
+Estudante de Análise e Desenvolvimento de Sistemas · João Pessoa, PB · Remoto
 
 ![Status](https://img.shields.io/badge/Status-Aberta_a_oportunidades_em_TI-14a89e?style=for-the-badge)
 ![Curso](https://img.shields.io/badge/ADS-4%C2%BA_per%C3%ADodo-0f2540?style=for-the-badge)
+![Foco](https://img.shields.io/badge/Foco-Est%C3%A1gio_%C2%B7_Dev_J%C3%BAnior_%C2%B7_QA-0A66C2?style=for-the-badge)
 
 </div>
 
@@ -14,20 +15,32 @@ Estudante de Análise e Desenvolvimento de Sistemas · Trabalho remoto
 
 ## 👩‍💻 Sobre mim
 
-Sou estudante do 4º período de Análise e Desenvolvimento de Sistemas, com formação técnica prévia em Informática e experiência prática em suporte e desenvolvimento no ambiente virtual de aprendizagem (AVA) da **Veni Creator Christian University (VCCU)**.
+Sou estudante do 4º período de Análise e Desenvolvimento de Sistemas, com formação técnica em Informática e experiência prática como estagiária de desenvolvimento e suporte ao ambiente virtual de aprendizagem (AVA) da **Veni Creator Christian University (VCCU)**.
 
-Gosto de diagnosticar problemas, traduzir demandas de usuários em soluções claras e aprender tecnologias novas, principalmente **Inteligência Artificial**. Meu perfil é analítico, organizado e comunicativo, e busco uma oportunidade em TI para crescer na área de desenvolvimento de software.
+Gosto de resolver problemas e de construir soluções organizadas, testadas e fáceis de manter. Aprendo na prática: transformo um problema em código, testo, ajusto e documento o que aprendi. Busco oportunidades de **Estágio, Desenvolvedora Júnior e QA (testes de software)**.
 
 ## 💼 O que faço hoje
 
 **Estagiária – Desenvolvedora e Suporte ao AVA · VCCU** (Jan/2026 – atual, home office)
 
 - 🎧 Suporte técnico de 1º nível a alunos e professores, com registro, acompanhamento e solução de chamados
-- 🛠️ Apoio ao desenvolvimento e à manutenção da plataforma: ajustes de interface, configuração de cursos, turmas, matrículas e atividades
-- 📚 Inclusão, revisão e atualização de conteúdos acadêmicos, cuidando da consistência e da qualidade dos dados
-- 🔎 Análise de falhas e dúvidas de uso, identificação da causa, proposta de correções e escalada às equipes responsáveis
-- 📝 Elaboração de instruções passo a passo para reduzir chamados recorrentes
-- 🌐 Autonomia em ambiente remoto, comunicação assíncrona e cumprimento de prazos
+- 🛠️ Manutenção da plataforma Moodle: ajustes de interface, cursos, turmas, matrículas e atividades
+- 📚 Atualização de conteúdos acadêmicos, cuidando da consistência e da qualidade dos dados
+- 🔎 Análise de falhas, identificação da causa, proposta de correções e escalada às equipes responsáveis
+- 📝 Instruções passo a passo que reduzem chamados recorrentes
+
+## 🚀 Projetos
+
+### [WePay](https://github.com/kimberlyjulia/wepay-expo) · app de despesas e gastos em grupo
+
+- **Backend:** API em Python (Flask) com MySQL, organizada em camadas (routes, controllers, services e models), com migrações e testes
+- **Frontend:** app em Expo Router (React Native), com telas, serviços de API e testes
+- **IA:** extração de dados de recibos a partir de imagens, usando o Google Gemini
+- **Qualidade e segurança:** monorepo com integração contínua no GitHub Actions (lint, verificação de tipos, testes e cobertura), autenticação com JWT e cuidado com segredos e variáveis de ambiente
+
+### [Sabor&Arte](https://github.com/kimberlyjulia/angular) · site em Angular
+
+Site do projeto Sabor&Arte, desenvolvido com Angular e TypeScript.
 
 ## 🧰 Tecnologias e ferramentas
 
@@ -38,10 +51,10 @@ Gosto de diagnosticar problemas, traduzir demandas de usuários em soluções cl
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![React Native](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![MySQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Moodle](https://img.shields.io/badge/Moodle-F98012?style=flat-square&logo=moodle&logoColor=white)
 ![Google Workspace](https://img.shields.io/badge/Google_Workspace-4285F4?style=flat-square&logo=google&logoColor=white)
 
@@ -51,30 +64,29 @@ Gosto de diagnosticar problemas, traduzir demandas de usuários em soluções cl
 | Lógica de programação · HTML5 e CSS3 · Moodle (AVA/LMS) | Intermediário |
 | JavaScript · Python · SQL e bancos de dados · Git e GitHub | Básico, em evolução |
 
-**Também trabalho com:** Service Desk · Troubleshooting · Documentação técnica · Análise de requisitos · Metodologias ágeis (Scrum/Kanban) · Versionamento de código
+**Também trabalho com:** Service Desk · Troubleshooting · Documentação técnica · Análise de requisitos · Testes · Metodologias ágeis (Scrum/Kanban)
 
-## 🚀 Projetos
+## 🤖 Inteligência Artificial
 
-| Projeto | Descrição | Stack |
-| --- | --- | --- |
-| [**WePay**](https://github.com/kimberlyjulia/wepay-expo) | App para registrar despesas pessoais e dividir gastos em grupo. Monorepo com API e aplicativo mobile, CI com lint, testes e verificação de tipos | Python · Flask · MySQL · Expo |
-| [**Sabor&Arte**](https://github.com/kimberlyjulia/angular) | Site para o projeto Sabor&Arte | Angular · TypeScript |
+Entusiasta de IA e Machine Learning: já integrei um modelo de linguagem a um aplicativo meu (o WePay) e quero aprofundar como a IA pode ajudar no dia a dia do desenvolvimento, sempre com atenção à privacidade e às boas práticas.
 
 ## 🎓 Formação
 
-- **Tecnólogo em Análise e Desenvolvimento de Sistemas** · Faculdade Maurício de Nassau · 2025 – 2027 (cursando, 4º período)
+- **Tecnólogo em Análise e Desenvolvimento de Sistemas** · Faculdade Maurício de Nassau (UNINASSAU) · 2025 – 2027 (cursando, 4º período)
 - **Ensino Médio Técnico em Informática** · ECIT Presidente João Goulart · 2022 – 2024
 
 ## 🎯 Em foco agora
 
 - Aprofundar JavaScript, Python e SQL com projetos práticos
+- Praticar testes de software e qualidade de código
 - Evoluir no uso de Git e GitHub: commits claros, branches e pull requests
-- Explorar Inteligência Artificial aplicada a software e educação
 
 ## 📫 Contato
 
-[![E-mail](https://img.shields.io/badge/E--mail-kimberlyjulia98%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kimberlyjulia98@gmail.com)
+Disponível para **Estágio, Dev Júnior e QA**: presencial em João Pessoa (PB), ou remoto e híbrido em todo o Brasil.
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-juliakimberly-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juliakimberly)
+[![E-mail](https://img.shields.io/badge/E--mail-kimberlyjulia98%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kimberlyjulia98@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-kimberlyjulia-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kimberlyjulia)
 
 <div align="center">
